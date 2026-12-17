@@ -1,236 +1,465 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  
-
-  
-  <title>Hexo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta property="og:type" content="website">
-<meta property="og:title" content="Hexo">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="John Doe">
-<meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
-  
-  
-    <link rel="icon" href="/favicon.png">
-  
-  
-    <link href="//fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet" type="text/css">
-  
-  
-<link rel="stylesheet" href="/css/style.css">
-
-<meta name="generator" content="Hexo 5.4.0"></head>
-
-<body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/" id="logo">Hexo</a>
-      </h1>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"></a>
-        
-          <a class="main-nav-link" href="/">Home</a>
-        
-          <a class="main-nav-link" href="/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-          <a id="nav-rss-link" class="nav-icon" href="/atom.xml" title="RSS Feed"></a>
-        
-        <a id="nav-search-btn" class="nav-icon" title="Search"></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#007ba3" />
+    <title>Runzhi Xie · 谢润志 | Xidian University</title>
+    <meta
+      name="description"
+      content="Runzhi Xie (谢润志), PhD student at Xidian University studying spatial omics, tissue organization and cell–cell communication. Papers and open-source software."
+    />
+    <link rel="canonical" href="https://xierunzhi.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://xierunzhi.github.io/?lang=en" />
+    <link rel="alternate" hreflang="zh-CN" href="https://xierunzhi.github.io/?lang=zh-CN" />
+    <meta property="og:title" content="Runzhi Xie · 谢润志 | Xidian University" />
+    <meta
+      property="og:description"
+      content="Spatial omics, tissue organization and cell–cell communication. Research, publications and software."
+    />
+    <meta property="og:image" content="https://xierunzhi.github.io/assets/fluorescence.webp" />
+    <meta property="og:image:alt" content="Art inspired by fluorescence microscopy" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://xierunzhi.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+    <link rel="stylesheet" href="homepage.css" />
+    <script defer src="homepage.js"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true">
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M2.5 12h19M12 2.5c-5.4 5-5.4 14 0 19 5.4-5 5.4-14 0-19Z" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" /></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+        <path d="m3.5 6 8.5 6 8.5-6" />
+      </symbol>
+      <symbol id="icon-git" viewBox="0 0 24 24">
+        <path
+          stroke="none"
+          fill="currentColor"
+          d="M12 .8A11.4 11.4 0 0 0 8.4 23c.56.1.76-.24.76-.55v-2.1c-3.18.69-3.85-1.35-3.85-1.35-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.74 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.52-2.54-.29-5.2-1.27-5.2-5.65 0-1.25.44-2.27 1.18-3.08-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.75 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.08 0 4.4-2.68 5.36-5.23 5.65.41.36.78 1.06.78 2.14v3.07c0 .31.2.66.78.55A11.4 11.4 0 0 0 12 .8Z"
+        />
+      </symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24">
+        <path d="M12 6.2C8 3.5 5 4 2 4.2V19c4-.8 7-.2 10 1.5C15 18.8 18 18.2 22 19V4.2C19 4 16 3.5 12 6.2v14.3Z" />
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2h1ZM14 2v6h5M9 12h6m-6 4h6" /></symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" /></symbol>
+      <symbol id="icon-out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="icon-up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8" /></symbol>
+    </svg>
+    <a class="skip" href="#bio"><span lang="en">Skip to biography</span><span lang="zh-CN">跳到个人简介</span></a>
+    <header>
+      <div class="bar">
+        <a class="identity" href="#about"
+          ><img
+            class="portrait"
+            src="assets/runzhi-xie.jpg"
+            width="246"
+            height="358"
+            alt="Runzhi Xie · 谢润志"
+          /><strong><span lang="en">Runzhi Xie</span><span lang="zh-CN">谢润志</span></strong
+          ><span class="alias"><span lang="en">谢润志</span><span lang="zh-CN">Runzhi Xie</span></span></a
+        >
+        <div class="lang">
+          <svg class="ico globe" aria-hidden="true"><use href="#icon-globe" /></svg
+          ><button data-lang="en">EN</button><span>/</span><button data-lang="zh-CN">中文</button>
+        </div>
+        <button class="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Menu / 导航">
+          <svg class="ico menu" aria-hidden="true"><use href="#icon-menu" /></svg>
+        </button>
       </div>
-    </div>
-  </div>
-</header>
-      <div class="outer">
-        <section id="main">
-  
-    <article id="post-hello-world-1" class="article article-type-post" itemscope itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2021/07/12/hello-world-1/" class="article-date">
-  <time datetime="2021-07-12T08:30:17.000Z" itemprop="datePublished">2021-07-12</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2021/07/12/hello-world-1/">hello world</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2021/07/12/hello-world-1/" data-id="ckr0eas7i000058v408970fda" class="article-share-link">Share</a>
-      
-      
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-hello-world" class="article article-type-post" itemscope itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2021/07/12/hello-world/" class="article-date">
-  <time datetime="2021-07-12T08:23:46.698Z" itemprop="datePublished">2021-07-12</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2021/07/12/hello-world/">Hello World</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2021/07/12/hello-world/" data-id="ckr0eas7n000158v4hgi9beps" class="article-share-link">Share</a>
-      
-      
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-
-
-</section>
-        
-          <aside id="sidebar">
-  
-    
-
-  
-    
-
-  
-    
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/07/">July 2021</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Recent Posts</h3>
-    <div class="widget">
-      <ul>
-        
-          <li>
-            <a href="/2021/07/12/hello-world-1/">hello world</a>
-          </li>
-        
-          <li>
-            <a href="/2021/07/12/hello-world/">Hello World</a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  
-</aside>
-        
+      <nav id="nav">
+        <a href="#about"><span lang="en">About</span><span lang="zh-CN">个人简介</span></a
+        ><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a
+        ><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a
+        ><a href="#software"><span lang="en">Software / Tools</span><span lang="zh-CN">开源软件</span></a
+        ><a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育经历</span></a
+        ><a href="#talks"><span lang="en">Talks</span><span lang="zh-CN">学术报告</span></a>
+      </nav>
+      <div class="social">
+        <a href="mailto:rzxie@stu.xidian.edu.cn" aria-label="Email / 邮箱" title="rzxie@stu.xidian.edu.cn"
+          ><svg class="ico mail" aria-hidden="true"><use href="#icon-mail" /></svg></a
+        ><a href="https://github.com/xierunzhi" aria-label="GitHub" title="GitHub"
+          ><svg class="ico git" aria-hidden="true"><use href="#icon-git" /></svg></a
+        ><a
+          href="https://pubmed.ncbi.nlm.nih.gov/?term=41764165%5Bpmid%5D+OR+41701761%5Bpmid%5D+OR+38191930%5Bpmid%5D"
+          aria-label="PubMed"
+          title="PubMed"
+          ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg
+        ></a>
       </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      &copy; 2021 John Doe<br>
-      Powered by <a href="http://hexo.io/" target="_blank">Hexo</a>
-    </div>
-  </div>
-</footer>
-    </div>
-    <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-</nav>
-    
-
-<script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
-
-
-  
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.css">
-
-  
-<script src="/fancybox/jquery.fancybox.pack.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-
-
-  </div>
-</body>
+    </header>
+    <main>
+      <section id="about">
+        <div class="hero">
+          <img
+            class="micrograph"
+            src="assets/fluorescence.webp"
+            width="1402"
+            height="1122"
+            alt=""
+            fetchpriority="high"
+          />
+          <div class="question">
+            <h1>
+              <span class="sr-only">Runzhi Xie · 谢润志 — </span
+              ><span lang="en">How do cells<br /><em>organize</em> and<br /><em>communicate</em>?</span
+              ><span lang="zh-CN">细胞如何<br /><em>构成组织</em>，<br />又如何<em>通讯</em>？</span>
+            </h1>
+            <a class="explore" href="#research"
+              ><span lang="en">Explore my research</span><span lang="zh-CN">探索研究方向</span
+              ><svg class="ico arrow" aria-hidden="true"><use href="#icon-arrow" /></svg
+            ></a>
+          </div>
+          <a href="#neighborhoods" class="target near"
+            ><span lang="en">Cellular neighborhoods</span><span lang="zh-CN">细胞邻域</span></a
+          >
+          <a href="#compartments" class="target far"
+            ><span lang="en">Tissue compartments</span><span lang="zh-CN">组织区室</span></a
+          >
+          <small
+            ><span lang="en">AI illustration inspired by fluorescence microscopy</span
+            ><span lang="zh-CN">荧光显微成像风格的 AI 插画</span></small
+          >
+        </div>
+        <div class="wrap bio" id="bio">
+          <h2><span lang="en">About</span><span lang="zh-CN">关于我</span></h2>
+          <h3><span lang="en">Biography</span><span lang="zh-CN">个人简介</span></h3>
+          <p>
+            <span lang="en"
+              >Hi, I’m <strong>Runzhi Xie</strong> (谢润志), a PhD student in the School of Computer Science and
+              Technology at <a href="https://en.xidian.edu.cn/">Xidian University</a> in Xi’an, China. My advisor
+              is <a href="https://web.xidian.edu.cn/lgao/">Prof. Lin Gao</a>.</span
+            ><span lang="zh-CN"
+              >你好！我是<strong>谢润志</strong>，目前在<a href="https://www.xidian.edu.cn/">西安电子科技大学</a
+              >计算机科学与技术学院攻读博士学位，导师是<a href="https://web.xidian.edu.cn/lgao/">高琳教授</a
+              >。</span
+            >
+          </p>
+          <p>
+            <span lang="en"
+              >I develop computational methods for single-cell and spatial omics. My research focuses on how cells
+              form neighborhoods, how those neighborhoods fit together into larger tissue compartments, and how
+              cells exchange signals in the tumor microenvironment.</span
+            ><span lang="zh-CN"
+              >我为单细胞和空间组学数据开发计算方法，研究细胞如何形成邻域、不同邻域如何组成更大尺度的组织区室，以及肿瘤微环境中的细胞如何相互传递信号。</span
+            >
+          </p>
+          <p>
+            <span lang="en"
+              >I co-developed <a href="#paper-hierarchy">HRCHY-CytoCommunity</a> to map tissue hierarchies and
+              <a href="#paper-driver">Driver2Comm</a> to study how cancer driver genes relate to cell–cell
+              communication.</span
+            ><span lang="zh-CN"
+              >我参与开发了 <a href="#paper-hierarchy">HRCHY-CytoCommunity</a> 和
+              <a href="#paper-driver">Driver2Comm</a
+              >，分别用于解析组织层级结构，以及研究癌症驱动基因与细胞间通讯的关系。</span
+            >
+          </p>
+          <div class="overview">
+            <div>
+              <h3>
+                <a href="#education"
+                  ><span lang="en">Education</span><span lang="zh-CN">教育经历</span
+                  ><svg class="ico arrow" aria-hidden="true"><use href="#icon-arrow" /></svg
+                ></a>
+              </h3>
+              <div class="school">
+                <strong
+                  ><span lang="en">PhD student in Computer Science and Technology</span
+                  ><span lang="zh-CN">计算机科学与技术 · 博士研究生</span></strong
+                ><br /><span lang="en">Xidian University, 2023 – Present</span
+                ><span lang="zh-CN">西安电子科技大学，2023 年至今</span>
+              </div>
+            </div>
+            <div>
+              <h3><span lang="en">Research interests</span><span lang="zh-CN">研究兴趣</span></h3>
+              <ul>
+                <li>
+                  <span lang="en">Spatial omics and tissue architecture</span
+                  ><span lang="zh-CN">空间组学与组织结构</span>
+                </li>
+                <li><span lang="en">Cell–cell communication</span><span lang="zh-CN">细胞间通讯</span></li>
+                <li><span lang="en">Graph learning</span><span lang="zh-CN">图学习</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="wrap block">
+        <h2><span lang="en">Research</span><span lang="zh-CN">研究方向</span></h2>
+        <div class="topics">
+          <article id="compartments">
+            <img class="figure" width="240" height="160" src="assets/hierarchy.svg" alt="" />
+            <h3><span lang="en">Tissue architecture</span><span lang="zh-CN">组织层级结构</span></h3>
+            <p>
+              <span lang="en"
+                >How do small groups of cells fit together to form larger tissue compartments? We use graph
+                learning to identify both levels on the same spatial map.</span
+              ><span lang="zh-CN"
+                >细胞邻域如何组成更大尺度的组织区室？我们用图学习在同一张空间图谱上识别这两个层级及其嵌套关系。</span
+              >
+            </p>
+            <a href="#paper-hierarchy"
+              >HRCHY-CytoCommunity<svg class="ico arrow" aria-hidden="true"><use href="#icon-arrow" /></svg
+            ></a>
+          </article>
+          <article id="signaling">
+            <img class="figure" width="240" height="160" src="assets/driver.svg" alt="" />
+            <h3><span lang="en">Cell–cell communication</span><span lang="zh-CN">细胞间通讯</span></h3>
+            <p>
+              <span lang="en"
+                >Which signals between cells are associated with driver genes in cancer cells? We study molecular
+                pathways that may connect the two.</span
+              ><span lang="zh-CN">癌细胞中的驱动基因与哪些细胞间信号有关？我们研究可能连接二者的分子通路。</span>
+            </p>
+            <a href="#paper-driver"
+              >Driver2Comm<svg class="ico arrow" aria-hidden="true"><use href="#icon-arrow" /></svg
+            ></a>
+          </article>
+          <article id="neighborhoods">
+            <img class="figure" width="240" height="160" src="assets/community.svg" alt="" />
+            <h3><span lang="en">Cellular neighborhoods</span><span lang="zh-CN">细胞邻域</span></h3>
+            <p>
+              <span lang="en"
+                >Which cell types tend to occur together in tissue? We use cell phenotypes and spatial proximity to
+                discover recurring neighborhoods.</span
+              ><span lang="zh-CN"
+                >哪些类型的细胞在组织中经常相邻？我们结合细胞表型与空间邻接关系，识别反复出现的细胞邻域。</span
+              >
+            </p>
+            <a href="#paper-community"
+              >CytoCommunity<svg class="ico arrow" aria-hidden="true"><use href="#icon-arrow" /></svg
+            ></a>
+          </article>
+        </div>
+      </section>
+      <section id="publications" class="wrap block">
+        <h2><span lang="en">Selected publications</span><span lang="zh-CN">代表论文</span></h2>
+        <article class="paper" id="paper-hierarchy">
+          <img class="figure" width="240" height="160" src="assets/hierarchy.svg" alt="" />
+          <div>
+            <div class="journal">Nature Communications<i></i>2026</div>
+            <h3>
+              <a href="https://doi.org/10.1038/s41467-026-70069-z"
+                >HRCHY-CytoCommunity identifies hierarchical tissue organization in cell-type spatial maps</a
+              >
+            </h3>
+            <p class="authors">
+              <b>Runzhi Xie</b>*, Zekun Wang*, Jianrui Liu, Han Xu, Yafei Xu, Jiadong Lin, Yuxuan Hu, Lin Gao
+            </p>
+            <div class="equal">
+              <span lang="en">* Equal contribution</span><span lang="zh-CN">* 共同第一作者</span>
+            </div>
+            <p lang="zh-CN" class="summary">从细胞类型空间图中识别相互嵌套的细胞邻域和组织区室。</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1038/s41467-026-70069-z"
+                ><svg class="ico file" aria-hidden="true"><use href="#icon-file" /></svg
+                ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a
+              ><a href="https://github.com/huBioinfo/HRCHY-CytoCommunity"
+                ><svg class="ico code" aria-hidden="true"><use href="#icon-code" /></svg><span lang="en">Code</span
+                ><span lang="zh-CN">代码</span></a
+              ><a href="https://hrchy-cytocommunity.readthedocs.io/en/latest/"
+                ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg><span lang="en">Docs</span
+                ><span lang="zh-CN">文档</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="paper" id="paper-driver">
+          <img class="figure" width="240" height="160" src="assets/driver.svg" alt="" />
+          <div>
+            <div class="journal">PLOS Computational Biology<i></i>2026</div>
+            <h3>
+              <a href="https://doi.org/10.1371/journal.pcbi.1013973"
+                >Bridging cancer cell-intrinsic driver genes and -extrinsic cell-cell communication with
+                Driver2Comm</a
+              >
+            </h3>
+            <p class="authors"><b>Runzhi Xie</b>, Junping Li, Yuxuan Hu, Lin Gao</p>
+            <p lang="zh-CN" class="summary">分析癌细胞内的驱动基因与肿瘤微环境中细胞通讯模式的关联。</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1371/journal.pcbi.1013973"
+                ><svg class="ico file" aria-hidden="true"><use href="#icon-file" /></svg
+                ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a
+              ><a href="https://github.com/huBioinfo/Driver2Comm"
+                ><svg class="ico code" aria-hidden="true"><use href="#icon-code" /></svg><span lang="en">Code</span
+                ><span lang="zh-CN">代码</span></a
+              ><a href="https://github.com/huBioinfo/Driver2Comm#tutorial"
+                ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg
+                ><span lang="en">Tutorial</span><span lang="zh-CN">教程</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="paper" id="paper-community">
+          <img class="figure" width="240" height="160" src="assets/community.svg" alt="" />
+          <div>
+            <div class="journal">Nature Methods<i></i>2024</div>
+            <h3>
+              <a href="https://doi.org/10.1038/s41592-023-02124-2"
+                >Unsupervised and supervised discovery of tissue cellular neighborhoods from cell phenotypes</a
+              >
+            </h3>
+            <p class="authors">
+              Yuxuan Hu, Jiazhen Rong, Yafei Xu, <b>Runzhi Xie</b>, Jacqueline Peng, Lin Gao, Kai Tan
+            </p>
+            <p lang="zh-CN" class="summary">通过无监督或有监督图学习，从细胞表型和空间位置中识别细胞邻域。</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1038/s41592-023-02124-2"
+                ><svg class="ico file" aria-hidden="true"><use href="#icon-file" /></svg
+                ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a
+              ><a href="https://github.com/huBioinfo/CytoCommunity"
+                ><svg class="ico code" aria-hidden="true"><use href="#icon-code" /></svg><span lang="en">Code</span
+                ><span lang="zh-CN">代码</span></a
+              ><a href="https://github.com/huBioinfo/CytoCommunity#usage"
+                ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg
+                ><span lang="en">Tutorial</span><span lang="zh-CN">教程</span></a
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="software" class="wrap block">
+        <h2><span lang="en">Open-source software</span><span lang="zh-CN">开源软件</span></h2>
+        <article class="software">
+          <div>
+            <h3>
+              <a href="https://github.com/huBioinfo/HRCHY-CytoCommunity"
+                >HRCHY-CytoCommunity<svg class="ico out" aria-hidden="true"><use href="#icon-out" /></svg
+              ></a>
+            </h3>
+            <p>
+              <span lang="en"
+                >Identifies nested cellular neighborhoods and tissue compartments from spatial maps of cell
+                types.</span
+              ><span lang="zh-CN">从细胞类型空间图中识别相互嵌套的细胞邻域和组织区室。</span>
+            </p>
+          </div>
+          <a href="https://hrchy-cytocommunity.readthedocs.io/en/latest/"
+            ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg><span lang="en">Docs</span
+            ><span lang="zh-CN">文档</span></a
+          >
+        </article>
+        <article class="software">
+          <div>
+            <h3>
+              <a href="https://github.com/huBioinfo/Driver2Comm"
+                >Driver2Comm<svg class="ico out" aria-hidden="true"><use href="#icon-out" /></svg
+              ></a>
+            </h3>
+            <p>
+              <span lang="en"
+                >Links driver genes in cancer cells to patterns of communication in the tumor
+                microenvironment.</span
+              ><span lang="zh-CN">分析癌细胞内的驱动基因与肿瘤微环境中细胞通讯模式的关联。</span>
+            </p>
+          </div>
+          <a href="https://github.com/huBioinfo/Driver2Comm#tutorial"
+            ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg><span lang="en">Tutorial</span
+            ><span lang="zh-CN">教程</span></a
+          >
+        </article>
+        <article class="software">
+          <div>
+            <h3>
+              <a href="https://github.com/huBioinfo/CytoCommunity"
+                >CytoCommunity<svg class="ico out" aria-hidden="true"><use href="#icon-out" /></svg
+              ></a>
+            </h3>
+            <p>
+              <span lang="en"
+                >Finds cellular neighborhoods in spatial maps using unsupervised or supervised graph
+                learning.</span
+              ><span lang="zh-CN">通过无监督或有监督图学习，从细胞表型和空间位置中识别细胞邻域。</span>
+            </p>
+          </div>
+          <a href="https://github.com/huBioinfo/CytoCommunity#usage"
+            ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg><span lang="en">Tutorial</span
+            ><span lang="zh-CN">教程</span></a
+          >
+        </article>
+      </section>
+      <section id="education" class="wrap block">
+        <h2><span lang="en">Education</span><span lang="zh-CN">教育经历</span></h2>
+        <div class="degree">
+          <time>2023 – <span lang="en">Present</span><span lang="zh-CN">至今</span></time>
+          <div>
+            <h3>
+              <span lang="en">Doctoral studies in Computer Science and Technology</span
+              ><span lang="zh-CN">计算机科学与技术 · 博士研究生</span>
+            </h3>
+            <a href="https://www.xidian.edu.cn/"
+              ><span lang="en">Xidian University</span><span lang="zh-CN">西安电子科技大学</span></a
+            >
+          </div>
+        </div>
+        <div class="degree">
+          <time>2021 – 2023</time>
+          <div>
+            <h3>
+              <span lang="en">Master’s studies in Computer Science and Technology</span
+              ><span lang="zh-CN">计算机科学与技术 · 硕士研究生</span>
+            </h3>
+            <a href="https://www.xidian.edu.cn/"
+              ><span lang="en">Xidian University</span><span lang="zh-CN">西安电子科技大学</span></a
+            >
+          </div>
+        </div>
+        <div class="degree">
+          <time>2017 – 2021</time>
+          <div>
+            <h3>
+              <span lang="en">Undergraduate studies in Computer Science and Technology</span
+              ><span lang="zh-CN">计算机科学与技术 · 本科</span>
+            </h3>
+            <a href="https://www.xidian.edu.cn/"
+              ><span lang="en">Xidian University</span><span lang="zh-CN">西安电子科技大学</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="talks" class="wrap block">
+        <h2><span lang="en">Talks</span><span lang="zh-CN">学术报告</span></h2>
+        <div class="degree">
+          <time>2026.03</time>
+          <div>
+            <h3>
+              <a href="https://www.aconf.org/conf_225351/contribution/64.html"
+                ><span lang="en">HRCHY-CytoCommunity: Decoding tissue hierarchies with graph neural networks</span
+                ><span lang="zh-CN">HRCHY-CytoCommunity：基于图神经网络的层次组织结构解析</span
+                ><svg class="ico out" aria-hidden="true"><use href="#icon-out" /></svg
+              ></a>
+            </h3>
+            <span lang="en">3rd National Conference on Genome Informatics · Oral presentation</span
+            ><span lang="zh-CN">第三届全国基因组信息学大会 · 口头报告</span>
+          </div>
+        </div>
+      </section>
+      <footer class="wrap">
+        <div class="social">
+          <a href="mailto:rzxie@stu.xidian.edu.cn" aria-label="Email / 邮箱" title="rzxie@stu.xidian.edu.cn"
+            ><svg class="ico mail" aria-hidden="true"><use href="#icon-mail" /></svg></a
+          ><a href="https://github.com/xierunzhi" aria-label="GitHub" title="GitHub"
+            ><svg class="ico git" aria-hidden="true"><use href="#icon-git" /></svg></a
+          ><a
+            href="https://pubmed.ncbi.nlm.nih.gov/?term=41764165%5Bpmid%5D+OR+41701761%5Bpmid%5D+OR+38191930%5Bpmid%5D"
+            aria-label="PubMed"
+            title="PubMed"
+            ><svg class="ico book" aria-hidden="true"><use href="#icon-book" /></svg
+          ></a>
+        </div>
+        <span>© Runzhi Xie</span><a href="mailto:rzxie@stu.xidian.edu.cn">rzxie@stu.xidian.edu.cn</a
+        ><a href="#about"
+          ><span lang="en">Back to top</span><span lang="zh-CN">回到顶部</span
+          ><svg class="ico up" aria-hidden="true"><use href="#icon-up" /></svg
+        ></a>
+      </footer>
+    </main>
+  </body>
 </html>
